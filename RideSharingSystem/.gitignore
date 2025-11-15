@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# build output
+build/
+
+# compiled binaries
+*.out
+*.o
+*.exe
+
+# Pharo image files (if added later)
+*.image
+*.changes
+*.sources
